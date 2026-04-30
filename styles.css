@@ -127,8 +127,8 @@ button { border: none; cursor: pointer; font-family: inherit; background: none; 
   position: absolute;
   inset: 0;
   pointer-events: none;
-  mask-image: radial-gradient(ellipse 70% 70% at 50% 50%, transparent 20%, black 65%);
-  -webkit-mask-image: radial-gradient(ellipse 70% 70% at 50% 50%, transparent 20%, black 65%);
+  mask-image: radial-gradient(ellipse 75% 75% at 50% 50%, transparent 38%, black 78%);
+  -webkit-mask-image: radial-gradient(ellipse 75% 75% at 50% 50%, transparent 38%, black 78%);
   overflow: hidden;
 }
 .floating-word {
@@ -834,10 +834,12 @@ button { border: none; cursor: pointer; font-family: inherit; background: none; 
   line-height: 1.65;
 }
 .step-connector {
-  color: var(--text-3);
-  font-size: 22px;
-  padding-top: 36px;
+  color: var(--teal);
+  font-size: 30px;
+  font-weight: 300;
+  padding-top: 30px;
   flex-shrink: 0;
+  opacity: 0.55;
 }
 
 /* ============================================================
@@ -888,6 +890,10 @@ button { border: none; cursor: pointer; font-family: inherit; background: none; 
   font-size: 14px;
   color: var(--text-2);
   line-height: 1.75;
+}
+.tip-card p strong {
+  color: var(--text);
+  font-weight: 600;
 }
 
 /* ============================================================

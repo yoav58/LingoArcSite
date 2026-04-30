@@ -169,11 +169,11 @@ function scheduleNextCycle() {
 }
 
 function startAutoPlay() {
-  // Initial: show back after 2.2s, then begin cycling
+  // Initial: show back after 4s so visitors absorb the front first
   flipTimer = setTimeout(() => {
     showBack();
     scheduleNextCycle();
-  }, 2200);
+  }, 4000);
 }
 
 function initFlashcard() {
